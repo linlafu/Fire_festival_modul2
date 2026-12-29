@@ -1,0 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Comforter+Brush&family=Yeseva+One&display=swap");
+
+:root {
+  --font-display: "Yeseva One", Georgia, serif;
+  --font-script: "Comforter Brush", cursive;
+}

@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Интерактивный веб-плакат о духах огня, воды и города."
+    />
+    <title>Духи среди нас — веб-плакат</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/fonts.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <main class="poster" aria-label="Плакат «Духи среди нас»">
+      <div class="poster__paper" aria-hidden="true"></div>
+      <img class="poster__shade" src="assets/Group%2010.png" alt="" aria-hidden="true" />
+
+      <div class="poster__initial-copy" aria-label="Духи">
+        <span class="initial-copy__duhi initial-copy__duhi--first">ДУХИ</span>
+        <span class="initial-copy__duhi initial-copy__duhi--second">ДУХИ</span>
+      </div>
+
+      <div class="poster__reveal-copy">
+        <span class="reveal-title reveal-title--festival">Фестиваль</span>
+        <span class="reveal-title reveal-title--duhi">Духи</span>
+        <span class="reveal-title reveal-title--duhov">Духов</span>
+        <span class="reveal-title reveal-title--fire">Огня</span>
+        <span class="reveal-title reveal-title--among">СРЕДИ</span>
+        <span class="reveal-title reveal-title--us">НАС</span>
+
+        <span class="reveal-duhi reveal-duhi--one">ДУХИ</span>
+        <span class="reveal-duhi reveal-duhi--two">ДУХИ</span>
+        <span class="reveal-duhi reveal-duhi--three">ДУХИ</span>
+        <span class="reveal-duhi reveal-duhi--four">ДУХИ</span>
+      </div>
+
+      <img class="tile tile--flame" src="assets/image%20102.png" alt="Красный орнамент пламени" />
+
+      <div class="flip-card tile--dragon">
+        <input class="flip-card__toggle" id="flip-dragon" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки дракона" />
+        <label class="flip-card__trigger" for="flip-dragon">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20103.png" alt="Гравюра с драконом и облаками" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20132.png" alt="Просыпающийся дракон с длинным телом" />
+              <span class="card-copy card-copy--dragon">
+                <span class="copy-item dragon-copy__name">ЧЖУ ЛУН</span>
+                <span class="copy-item dragon-copy__translation">燭龍 · ДРАКОН-СВЕЧА</span>
+                <span class="copy-item dragon-copy__description">
+                  Древний дракон, чьё дыхание приносит свет, а открытие глаз сменяет ночь днём.
+                  В его образе заключена первозданная сила небес и вечный круговорот света и тьмы.
+                </span>
+                <span class="copy-item dragon-copy__element">СТИХИЯ · СВЕТ И ОГОНЬ</span>
+                <span class="copy-item dragon-copy__symbol">СИМВОЛ · ПЕРЕРОЖДЕНИЕ И ЦИКЛ ВРЕМЕНИ</span>
+                <span class="copy-item dragon-copy__zzz dragon-copy__zzz--one">z</span>
+                <span class="copy-item dragon-copy__zzz dragon-copy__zzz--two">z</span>
+                <span class="copy-item dragon-copy__zzz dragon-copy__zzz--three">z</span>
+              </span>
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card tile--cranes">
+        <input class="flip-card__toggle" id="flip-cranes" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки журавлей" />
+        <label class="flip-card__trigger" for="flip-cranes">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20104.png" alt="Два летящих журавля" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20104_2.png" alt="Красное солнце и облака над тёмным пейзажем" />
+              <span class="card-copy card-copy--cranes">
+                <span class="copy-item cranes-copy__many cranes-copy__many--one">МНОГО</span>
+                <span class="copy-item cranes-copy__many cranes-copy__many--two">МНОГО</span>
+                <span class="copy-item cranes-copy__many cranes-copy__many--three">МНОГО</span>
+                <span class="copy-item cranes-copy__many cranes-copy__many--four">МНОГО</span>
+                <span class="copy-item cranes-copy__time">ВРЕМЕНИ</span>
+                <span class="copy-item cranes-copy__passed">ПРОШЛО</span>
+                <span class="copy-item cranes-copy__burned">СГОРЕЛО</span>
+              </span>
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card flip-card--random-spin flip-card--spin-a tile--peony">
+        <input class="flip-card__toggle" id="flip-peony" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки пиона" />
+        <label class="flip-card__trigger" for="flip-peony">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20105.png" alt="Пион на красном фоне в клетку" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20105_2.png" alt="Раскрывшийся цветок на красной сетке" />
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card tile--sun-mountains">
+        <input class="flip-card__toggle" id="flip-sun" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки солнца" />
+        <label class="flip-card__trigger" for="flip-sun">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20106.png" alt="Красное солнце над горами" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20133.png" alt="Солнце над волнами и облаками" />
+              <span class="card-copy card-copy--sun">
+                <span class="copy-item sun-copy__after">СПУСТЯ</span>
+                <span class="copy-item sun-copy__thousand sun-copy__thousand--one">ТЫСЯЧИ</span>
+                <span class="copy-item sun-copy__question sun-copy__question--one">ТЫСЯЧИ?</span>
+                <span class="copy-item sun-copy__question sun-copy__question--two">ТЫСЯЧИ?</span>
+                <span class="copy-item sun-copy__question sun-copy__question--three">ТЫСЯЧИ?</span>
+                <span class="copy-item sun-copy__years">ЛЕТ</span>
+                <span class="copy-item sun-copy__sleep">СНА</span>
+              </span>
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card tile--lotus">
+        <input class="flip-card__toggle" id="flip-lotus" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки лотоса" />
+        <label class="flip-card__trigger" for="flip-lotus">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20107.png" alt="Цветок лотоса" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20107_2.png" alt="Пион и облака на светлом фоне" />
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <img class="tile tile--chevron" src="assets/image%20108.png" alt="Чёрно-кремовый геометрический узор" />
+
+      <div class="flip-card flip-card--random-spin flip-card--spin-b tile--lantern">
+        <input class="flip-card__toggle" id="flip-lantern" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки фонаря" />
+        <label class="flip-card__trigger" for="flip-lantern">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20109.png" alt="Фонарь среди концентрических линий" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20109_2.png" alt="Красный фонарь среди концентрических линий" />
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card tile--pagoda">
+        <input class="flip-card__toggle" id="flip-pagoda" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки пагоды" />
+        <label class="flip-card__trigger" for="flip-pagoda">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20110.png" alt="Пагода" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20110_2.png" alt="Пагода с огнём внутри" />
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <img class="tile tile--checker" src="assets/image%20111.png" alt="Шахматный узор" />
+
+      <div class="flip-card tile--blossom">
+        <input class="flip-card__toggle" id="flip-blossom" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки цветущей ветки" />
+        <label class="flip-card__trigger" for="flip-blossom">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20112.png" alt="Цветущая ветка сакуры" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20112_2.png" alt="Огненная птица среди цветущих ветвей" />
+              <span class="card-copy card-copy--phoenix">
+                <span class="copy-item phoenix-copy__name">ФЭНХУАН</span>
+                <span class="copy-item phoenix-copy__translation">鳳凰 · ПТИЦА</span>
+                <span class="copy-item phoenix-copy__rebirth">ВОЗРОЖДЕНИЯ</span>
+                <span class="copy-item phoenix-copy__description">
+                  Когда пламя поглощает всё живое, из его пепла поднимается новая жизнь.
+                  Фэнхуан — символ вечного обновления, гармонии и бессмертия. Его появление
+                  знаменует завершение одного цикла и начало другого.
+                </span>
+                <span class="copy-item phoenix-copy__life">Новая жизнь</span>
+              </span>
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="water-panel water-panel--drop tile--water" aria-label="Круги на воде с падающей каплей">
+        <img src="assets/image%20113.png" alt="Круги и капля на воде" />
+        <span class="water-panel__drop" aria-hidden="true"></span>
+        <span class="water-panel__ripple" aria-hidden="true"></span>
+      </div>
+
+      <div class="flip-card tile--koi">
+        <input class="flip-card__toggle" id="flip-koi" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки рыб" />
+        <label class="flip-card__trigger" for="flip-koi">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20114.png" alt="Две рыбы кои" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20114_2.png" alt="Дракон и две рыбы среди облаков" />
+              <span class="card-copy card-copy--koi">
+                <span class="copy-item koi-copy__sleep">НАЕЛСЯ И СПИТ</span>
+              </span>
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <img class="tile tile--mountain-strip" src="assets/image%20115.png" alt="Фрагмент горной гравюры" />
+
+      <div class="flip-card tile--signal">
+        <input class="flip-card__toggle" id="flip-signal" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки светофора" />
+        <label class="flip-card__trigger" for="flip-signal">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20117.png" alt="Красный световой знак на ночной улице" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20117_2.png" alt="Зелёный световой знак на ночной улице" />
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="water-panel water-panel--reflection tile--reflection" aria-label="Отражение огней и волны на воде">
+        <img src="assets/image%20119.png" alt="Отражение огней в воде" />
+        <span class="water-panel__shimmer" aria-hidden="true"></span>
+        <span class="water-panel__ripple water-panel__ripple--wide" aria-hidden="true"></span>
+      </div>
+
+      <div class="flip-card tile--ac-building">
+        <input class="flip-card__toggle" id="flip-ac" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки городского фасада" />
+        <label class="flip-card__trigger" for="flip-ac">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20120.png" alt="Фасад городского здания с кондиционерами" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20120_2.png" alt="Городской фасад, охваченный огненными облаками" />
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card tile--lamps">
+        <input class="flip-card__toggle" id="flip-lamps" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки фонарей" />
+        <label class="flip-card__trigger" for="flip-lamps">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20121.png" alt="Уличные фонари над мостом" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20121_2.png" alt="Фейерверки над мостом и фонарями" />
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <img class="tile tile--water-strip" src="assets/image%20122.png" alt="Узкая полоса воды" />
+
+      <div class="flip-card tile--replacement">
+        <input class="flip-card__toggle" id="flip-walkers" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки прохожих" />
+        <label class="flip-card__trigger" for="flip-walkers">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20123.png" alt="Городская улица с прохожими" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20123_2.png" alt="Прохожие и огненный дух на переходе" />
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card flip-card--random-spin flip-card--spin-c tile--headphones">
+        <input class="flip-card__toggle" id="flip-headphones" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки наушников" />
+        <label class="flip-card__trigger" for="flip-headphones">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20124.png" alt="Наушники" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20124_2.png" alt="Наушники на светлом фоне" />
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card tile--tower">
+        <input class="flip-card__toggle" id="flip-tower" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки башни" />
+        <label class="flip-card__trigger" for="flip-tower">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20125.png" alt="Высотное здание" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20125_2.png" alt="Ночной поезд с огненной птицей" />
+              <span class="card-copy card-copy--city">
+                <span class="copy-item city-copy__after">СПУСТЬ ТЫСЯЧИ</span>
+                <span class="copy-item city-copy__thousands city-copy__thousands--one">ТЫСЯЧИ</span>
+                <span class="copy-item city-copy__thousands city-copy__thousands--two">ТЫСЯЧИ</span>
+                <span class="copy-item city-copy__years city-copy__years--one">ЛЕТ</span>
+                <span class="copy-item city-copy__years city-copy__years--two">ЛЕТ</span>
+                <span class="copy-item city-copy__years city-copy__years--three">ЛЕТ</span>
+                <span class="copy-item city-copy__they">ОНИ</span>
+                <span class="copy-item city-copy__wake city-copy__wake--one">ПРОСНУЛИСЬ</span>
+                <span class="copy-item city-copy__wake city-copy__wake--two">ПРОСНУЛИСЬ</span>
+                <span class="copy-item city-copy__wake city-copy__wake--three">ПРОСНУЛИСЬ</span>
+              </span>
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card flip-card--random-spin flip-card--spin-d tile--sunset-tower">
+        <input class="flip-card__toggle" id="flip-sunset" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки здания на закате" />
+        <label class="flip-card__trigger" for="flip-sunset">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20126.png" alt="Городское здание на фоне красного солнца" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20126_2.png" alt="Высотные здания и огненный дракон" />
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card tile--tower-close">
+        <input class="flip-card__toggle" id="flip-tower-close" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки городских башен" />
+        <label class="flip-card__trigger" for="flip-tower-close">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20127.png" alt="Городские башни" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20127_2.png" alt="Городские башни и огненный дракон" />
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card tile--wheel">
+        <input class="flip-card__toggle" id="flip-wheel" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки колеса" />
+        <label class="flip-card__trigger" for="flip-wheel">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20129.png" alt="Колесо и тени на стене" />
+            </span>
+            <span class="flip-card__face flip-card__face--back flip-card__face--wheel-back">
+              <img class="wheel-back__art" src="assets/image%20134.png" alt="Лисий дух возле колеса" />
+              <span class="card-copy card-copy--wheel">
+                <span class="copy-item wheel-copy__want">Хочу</span>
+                <span class="copy-item wheel-copy__awake">Проснулся</span>
+              </span>
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="flip-card flip-card--random-spin flip-card--spin-e tile--stool">
+        <input class="flip-card__toggle" id="flip-stool" type="checkbox" autocomplete="off" aria-label="Закрепить обратную сторону карточки фонаря с духом" />
+        <label class="flip-card__trigger" for="flip-stool">
+          <span class="flip-card__inner">
+            <span class="flip-card__face flip-card__face--front">
+              <img src="assets/image%20130.png" alt="Низкая табуретка" />
+            </span>
+            <span class="flip-card__face flip-card__face--back">
+              <img src="assets/image%20130_2.png" alt="Сонный дух под уличным фонарём" />
+              <span class="card-copy card-copy--stool">
+                <span class="copy-item stool-copy__question stool-copy__question--one">?</span>
+                <span class="copy-item stool-copy__question stool-copy__question--two">?</span>
+                <span class="copy-item stool-copy__question stool-copy__question--three">?</span>
+              </span>
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <div class="footer-flip">
+        <input class="footer-flip__toggle" id="flip-footer" type="checkbox" autocomplete="off" aria-label="Закрепить нижнюю подпись в прямом положении" />
+        <label class="footer-flip__trigger" for="flip-footer">
+          <span class="footer-flip__inner">
+            <span class="footer-flip__face footer-flip__face--front">
+              <span class="footer-flip__text footer-flip__text--code">БРИЦП261</span>
+              <span class="footer-flip__text footer-flip__text--name">Лавр Брюхов</span>
+            </span>
+            <span class="footer-flip__face footer-flip__face--back">
+              <span class="footer-flip__text footer-flip__text--name">Лавр Брюхов</span>
+              <span class="footer-flip__text footer-flip__text--code">БРИЦП261</span>
+            </span>
+          </span>
+        </label>
+      </div>
+    </main>
+  </body>
+</html>
