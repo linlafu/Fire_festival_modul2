@@ -1,6 +1,6 @@
 # «Духи среди нас» — веб-плакат фестиваля духов огня
 
-[Открыть плакат локально](index.html)
+[Открыть плакат](https://linlafu.github.io/Fire_festival_modul2/)
 
 Учебный проект на HTML и CSS. Сайт работает без JavaScript и сборки. Разметка плаката находится в [index.html](https://github.com/linlafu/Fire_festival_modul2/blob/main/index.html), изображения — в [assets](https://github.com/linlafu/Fire_festival_modul2/tree/main/assets), а стили подключаются отдельно: [сброс](https://github.com/linlafu/Fire_festival_modul2/blob/main/styles/reset.css), [шрифты](https://github.com/linlafu/Fire_festival_modul2/blob/main/styles/fonts.css) и [оформление и анимации](https://github.com/linlafu/Fire_festival_modul2/blob/main/styles/style.css).
 
