@@ -276,60 +276,6 @@ body {
   transform: rotateY(180deg);
 }
 
-.flip-card--random-spin {
-  transform-origin: center;
-  animation-name: random-card-spin;
-  animation-timing-function: ease-in-out;
-  animation-iteration-count: infinite;
-}
-
-.flip-card--spin-a {
-  animation-duration: 13.8s;
-  animation-delay: -4.3s;
-}
-
-.flip-card--spin-b {
-  animation-duration: 17.1s;
-  animation-delay: -9.2s;
-}
-
-.flip-card--spin-c {
-  animation-duration: 11.6s;
-  animation-delay: -2.1s;
-}
-
-.flip-card--spin-d {
-  animation-duration: 15.3s;
-  animation-delay: -11.4s;
-}
-
-.flip-card--spin-e {
-  animation-duration: 19.2s;
-  animation-delay: -6.8s;
-}
-
-.flip-card--random-spin:hover,
-.flip-card--random-spin:has(.flip-card__toggle:checked) {
-  animation: none;
-  transform: rotate(0deg);
-}
-
-@keyframes random-card-spin {
-  0%,
-  80% {
-    transform: rotate(0deg);
-  }
-
-  84% {
-    transform: rotate(180deg);
-  }
-
-  88%,
-  100% {
-    transform: rotate(360deg);
-  }
-}
-
 .flip-card__toggle:focus-visible + .flip-card__trigger .flip-card__inner {
   outline: 2px solid #f5ddc7;
   outline-offset: 4px;
@@ -437,9 +383,7 @@ body {
   top: 62.15%;
   left: 42.3%;
   width: 14.05%;
-  direction: rtl;
-  unicode-bidi: bidi-override;
-  text-align: right;
+  text-align: left;
 }
 
 .poster:has(.flip-card:hover) .initial-copy__duhi--first,
@@ -1284,10 +1228,6 @@ body {
     transition-duration: 1ms;
   }
 
-  .flip-card--random-spin {
-    animation: none;
-  }
-
   .water-panel__drop,
   .water-panel__ripple,
   .water-panel__ripple::after,
@@ -1349,28 +1289,28 @@ body {
   .tile--sun-mountains {
     left: 10%;
     top: 23.4%;
-    width: 24.5%;
+    width: 20.1%;
     height: 12.7%;
   }
 
   .tile--lantern {
-    left: 34.5%;
+    left: 30.1%;
     top: 25.6%;
-    width: 14.9%;
+    width: 19.1%;
     height: 10.5%;
   }
 
   .tile--chevron {
     left: 10%;
     top: 36.1%;
-    width: 24.5%;
+    width: 20.1%;
     height: 3.4%;
   }
 
   .tile--checker {
-    left: 34.5%;
+    left: 30.1%;
     top: 36.1%;
-    width: 14.9%;
+    width: 19.1%;
     height: 3.4%;
   }
 
@@ -1385,21 +1325,21 @@ body {
     left: 10%;
     top: 39.5%;
     width: 39.2%;
-    height: 8%;
+    height: 8.8%;
   }
 
   .tile--water {
     left: 10%;
-    top: 47.5%;
+    top: 48.3%;
     width: 39.2%;
-    height: 6.2%;
+    height: 5.3%;
   }
 
   .tile--reflection {
     left: 10%;
-    top: 53.8%;
+    top: 53.6%;
     width: 39.2%;
-    height: 6.2%;
+    height: 5.4%;
   }
 
   .tile--wheel {
@@ -1411,9 +1351,9 @@ body {
 
   .tile--stool {
     left: 10%;
-    top: 60%;
+    top: 59%;
     width: 39.2%;
-    height: 10.8%;
+    height: 8.9%;
   }
 
   .tile--tower {
@@ -1425,23 +1365,23 @@ body {
 
   .tile--signal {
     left: 10%;
-    top: 68.1%;
+    top: 67.9%;
     width: 20.2%;
-    height: 9.2%;
+    height: 10.8%;
   }
 
   .tile--sunset-tower {
     left: 30.4%;
-    top: 68.1%;
+    top: 67.9%;
     width: 18.8%;
-    height: 9.2%;
+    height: 10.8%;
   }
 
   .tile--replacement {
     left: 10%;
-    top: 82.2%;
+    top: 79.1%;
     width: 39.2%;
-    height: 5.5%;
+    height: 3.4%;
   }
 
   .tile--tower-close {
@@ -1535,7 +1475,7 @@ body {
     text-align: left;
     font-size: 8.5cqw;
     opacity: 1;
-    transform: rotate(180deg);
+    transform: none;
   }
 
   .poster:has(.flip-card:hover) .poster__initial-copy .initial-copy__duhi--first,
@@ -1550,7 +1490,7 @@ body {
   .poster:has(.flip-card:hover) .poster__initial-copy .initial-copy__duhi--second,
   .poster:has(.flip-card__toggle:checked) .poster__initial-copy .initial-copy__duhi--second {
     opacity: 1;
-    transform: rotate(180deg);
+    transform: none;
   }
 
   .footer-flip {
